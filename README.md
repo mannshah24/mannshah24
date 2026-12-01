@@ -1,103 +1,115 @@
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&height=300&section=header&text=Hello,%20I'm%20Mann%20Shah!&fontSize=50&animation=fadeIn&fontAlignY=38&desc=Turning%20Code%20Into%20Innovation&descAlignY=51&descAlign=62" />
-</div>
 
-<div align="center">
-  
-  <h3>💻 Full Stack Engineer | Software Developer | Tech Explorer</h3>
+<!-- Animated Holographic ASCII Portrait + Terminal Card -->
+<img src="./assets/banner.svg" alt="Mann Shah Animated ASCII Terminal" width="100%" />
 
-  <p>
-    I am a Pre-Final Year Computer Science student passionate about building scalable web applications and solving real-world problems. 
-    <br>From crafting intuitive user interfaces to architecting robust backends, I love the entire development lifecycle.
-  </p>
+<br />
 
+<!-- Dynamic Typing Tagline -->
+<a href="https://github.com/mannshah24">
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=20&duration=3000&pause=1000&color=C084FC&center=true&vCenter=true&multiline=false&width=700&lines=Building+Deterministic+On-Chain+Rails+for+AI+Agents;President+%40+Code+Vimarsh+%E2%80%A2+CSE+%40+MSU+Baroda;Full-Stack+AI%2C+Computer+Vision+%26+Web3+Hackathon+Builder" alt="Typing SVG" />
+</a>
+
+<br />
+
+<!-- Social Pill Badges -->
+<p>
+  <a href="https://x.com/mannshah24">
+    <img src="https://img.shields.io/badge/X-@mannshah24-09090d?style=for-the-badge&logo=x&logoColor=c084fc&labelColor=09090d" />
+  </a>
+  <a href="mailto:mannshah2405@gmail.com">
+    <img src="https://img.shields.io/badge/Email-mannshah2405@gmail.com-09090d?style=for-the-badge&logo=gmail&logoColor=facc15&labelColor=09090d" />
+  </a>
   <a href="https://github.com/mannshah24">
-    <img src="https://img.shields.io/github/followers/mannshah24?label=Follow&style=social" alt="Follow Mann Shah" />
+    <img src="https://komarev.com/ghpvc/?username=mannshah24&label=PROFILE+VIEWS&color=a855f7&style=for-the-badge" />
   </a>
-  <a href="https://linkedin.com/in/your-linkedin-id">
-    <img src="https://img.shields.io/badge/Connect-LinkedIn-blue?style=social&logo=linkedin" alt="LinkedIn" />
-  </a>
+</p>
+
 </div>
 
 ---
 
-### 🚀 **About Me**
+### `>_` Featured Builds
 
-- 🎓 I’m a **Computer Science & Engineering Student** (3rd Year).
-- 🏆 **Core Team Member** at Code Vimarsh (Hackolics).
-- 🔭 Currently working on **OS Zero** (Next.js & React Three Fiber).
-- 🛠 My main stack includes **MERN, Next.js, Python, and TypeScript**.
-- 💡 I also explore **Web3 & Blockchain** (Solana/Ethereum) on the side.
-- 🤝 Open to collaborating on **Full Stack & AI Projects**.
+| Project | What It Does | Core Stack |
+| :--- | :--- | :--- |
+| **ClassLens** | Production AI university attendance system with real-time face detection & recognition | `SCRFD` `AdaFace` `Flutter` `React` `Node.js` `RabbitMQ` `Celery` `PostgreSQL` |
+| **Obligor** | Confidential two-party portfolio clearing protocol using MPC & hardware-attested TEEs | `Solana` `Arcium MPC` `Monad TEEs` `Rust` `Next.js` |
+| **VendingAgent** | Decentralized pay-per-call AI API gateway powered by x402 micropayments | `Hedera` `Chainlink CRE` `x402` `TypeScript` |
+| **AgentInvoice** | On-chain invoice financing with decentralized CIBIL credit-scoring & agent rails | `Hedera x402` `Chainlink` `Solidity` `Next.js` |
+| **AuraMesh** | AI-powered hybrid P2P mesh networking emergency communication platform *(3rd in Gujarat, IBM AI Innovation Challenge)* | `AI/ML` `P2P Mesh` `Full-Stack` |
 
 ---
 
-### 🛠 **Tech Stack**
+### `>_` Interactive Dossier *(Click to Expand)*
+
+<details>
+<summary><b>🏆 Hackathon & Leadership Highlights</b></summary>
+<br />
+
+- **President — Code Vimarsh (MSU Baroda):** Mentoring 100+ students in DSA, competitive programming, and placement prep while organizing university-wide coding contests.
+- **3rd Position (Gujarat) — IBM AI Innovation Challenge 2026:** Built *AuraMesh* for resilient offline emergency comms.
+- **3rd Place — MSU Hack-a-throne 2025:** Engineered *StockSense AI*, a predictive financial analytics platform.
+- **Global Hackathon Builder:** Shipped full-stack AI + Web3 prototypes at ETHGlobal New Delhi, ETHOnline, ETHGlobal Mumbai, and Hacker House Goa.
+
+</details>
+
+<details>
+<summary><b>⚡ Tech Arsenal</b></summary>
+<br />
+
+**Languages**  
+![Rust](https://img.shields.io/badge/Rust-09090d?style=for-the-badge&logo=rust&logoColor=facc15)
+![Solidity](https://img.shields.io/badge/Solidity-09090d?style=for-the-badge&logo=solidity&logoColor=c084fc)
+![TypeScript](https://img.shields.io/badge/TypeScript-09090d?style=for-the-badge&logo=typescript&logoColor=38bdf8)
+![Python](https://img.shields.io/badge/Python-09090d?style=for-the-badge&logo=python&logoColor=facc15)
+![C++](https://img.shields.io/badge/C++-09090d?style=for-the-badge&logo=cplusplus&logoColor=c084fc)
+![Dart](https://img.shields.io/badge/Dart-09090d?style=for-the-badge&logo=dart&logoColor=38bdf8)
+
+**AI, Web3 & Systems**  
+![Solana](https://img.shields.io/badge/Solana-09090d?style=for-the-badge&logo=solana&logoColor=c084fc)
+![Next.js](https://img.shields.io/badge/Next.js-09090d?style=for-the-badge&logo=nextdotjs&logoColor=ffffff)
+![React](https://img.shields.io/badge/React-09090d?style=for-the-badge&logo=react&logoColor=38bdf8)
+![Flutter](https://img.shields.io/badge/Flutter-09090d?style=for-the-badge&logo=flutter&logoColor=38bdf8)
+![Node.js](https://img.shields.io/badge/Node.js-09090d?style=for-the-badge&logo=nodedotjs&logoColor=22c55e)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-09090d?style=for-the-badge&logo=postgresql&logoColor=38bdf8)
+![RabbitMQ](https://img.shields.io/badge/RabbitMQ-09090d?style=for-the-badge&logo=rabbitmq&logoColor=f97316)
+![AWS](https://img.shields.io/badge/AWS-09090d?style=for-the-badge&logo=amazonwebservices&logoColor=facc15)
+
+</details>
+
+<details>
+<summary><b>🧠 Current Research & Experiments</b></summary>
+<br />
+
+- Deterministic smart-contract guardrails (Solana PDAs & CPIs) for constraining autonomous AI agents
+- Verifiable AI inference via zkML and Trusted Execution Environments (TEEs)
+- High-craft interactive WebGL / scroll-driven developer UIs
+
+</details>
+
+---
+
+### `>_` Telemetry & Activity
 
 <div align="center">
-  
-  **Languages**
-  <br>
-  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" />
-  <img src="https://img.shields.io/badge/TypeScript-007ACC?style=for-the-badge&logo=typescript&logoColor=white" />
-  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" />
-  <img src="https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=c%2B%2B&logoColor=white" />
-
-  <br><br>
-  
-  **Frontend & Backend**
-  <br>
-  <img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" />
-  <img src="https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=next.js&logoColor=white" />
-  <img src="https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white" />
-  <img src="https://img.shields.io/badge/Tailwind_CSS-38B2AC?style=for-the-badge&logo=tailwind-css&logoColor=white" />
-  <img src="https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white" />
-
-  <br><br>
-
-  **Tools & Specialized**
-  <br>
-  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" />
-  <img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white" />
-  <img src="https://img.shields.io/badge/TensorFlow-FF6F00?style=for-the-badge&logo=tensorflow&logoColor=white" />
-  <img src="https://img.shields.io/badge/Solana-9945FF?style=for-the-badge&logo=solana&logoColor=white" />
+  <img height="170em" src="https://github-readme-stats.vercel.app/api?username=mannshah24&show_icons=true&bg_color=09090d&border_color=a855f7&title_color=c084fc&icon_color=facc15&text_color=e4e4e7&hide_border=false" />
+  <img height="170em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=mannshah24&layout=compact&bg_color=09090d&border_color=a855f7&title_color=c084fc&text_color=e4e4e7&hide_border=false" />
 </div>
 
----
-
-### 📂 **Featured Projects**
-
-| **STEADY** 📈 | **Smart Campus Utility Hub** 🎓 | **Illusion Breaker** 🛡️ |
-|:---:|:---:|:---:|
-| **Stock Prediction System**<br>AI-driven analytics tool using LSTM models, Python (FastAPI), and React for real-time market insights. | **University Management**<br>A comprehensive platform for managing timetables, electives, and campus utilities built with React & Node.js. | **Security & Privacy**<br>Advanced tool for detecting deepfakes/digital anomalies, focusing on user privacy and digital safety. |
-| [View Repo](https://github.com/mannshah24/steady-repo-link) | [View Repo](https://github.com/mannshah24/smart-campus-link) | [View Repo](https://github.com/mannshah24/illusion-breaker-link) |
-
----
-
-### 📊 **GitHub Stats**
+<br />
 
 <div align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=mannshah24&show_icons=true&theme=midnight-purple&hide_border=true&bg_color=00000000" alt="Mann's GitHub Stats" />
-  <br>
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=mannshah24&layout=compact&theme=midnight-purple&hide_border=true&bg_color=00000000" alt="Top Languages" />
+  <img src="https://streak-stats.demolab.com?user=mannshah24&background=09090D&border=A855F7&ring=C084FC&fire=FACC15&currStreakLabel=C084FC&sideLabels=E4E4E7&currStreakNum=FFFFFF&sideNums=FFFFFF&dates=A1A1AA" alt="GitHub Streak" />
 </div>
 
+<br />
+
+<!-- Contribution Snake Animation (auto-generated via GitHub Action) -->
 <div align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=mannshah24&theme=midnight-purple&hide_border=true&background=00000000" alt="Streak Stats" />
-</div>
-
----
-
-### 📫 **Let's Connect**
-
-<div align="center"> 
-  <a href="https://linkedin.com/in/your-linkedin-id">
-    <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" />
-  </a>
-  <a href="mailto:your-email@example.com">
-    <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" />
-  </a>
-  <a href="https://twitter.com/your-twitter-handle">
-    <img src="https://img.shields.io/badge/X_(Twitter)-000000?style=for-the-badge&logo=x&logoColor=white" />
-  </a>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/mannshah24/mannshah24/output/github-contribution-grid-snake-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/mannshah24/mannshah24/output/github-contribution-grid-snake.svg" />
+    <img alt="Contribution Snake" src="https://raw.githubusercontent.com/mannshah24/mannshah24/output/github-contribution-grid-snake-dark.svg" />
+  </picture>
 </div>
