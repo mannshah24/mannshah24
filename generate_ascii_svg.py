@@ -46,13 +46,13 @@ ascii_height = row_count * line_height
 svg_height = max(410, int(top_offset + ascii_height + 30))
 svg_width = 880
 
-# Build vertical rain-drop columns for the portrait
+# Build portrait columns, initial bright streaks, and continuous background rain
 col_svg_elements = []
 streak_svg_elements = []
+bg_rain_elements = []
 
 for x_idx, col_cells in enumerate(ascii_columns):
     x_pos = left_offset + x_idx * char_width
-    # Staggered wave + slight randomness for organic Matrix rain feel
     delay = round(0.1 + (x_idx % 9) * 0.11 + random.uniform(0.0, 0.35), 3)
 
     tspans = []
@@ -65,7 +65,7 @@ for x_idx, col_cells in enumerate(ascii_columns):
         f'style="animation-delay: {delay}s">{"".join(tspans)}</text>'
     )
 
-    # Add a falling Matrix raindrop streak on every 3rd column
+    # Initial bright drop-in streak (every 3rd column)
     if x_idx % 3 == 0:
         glyph_stream = "".join(
             f'<tspan x="{x_pos:.1f}" dy="{0 if i == 0 else 11.5}">'
@@ -76,6 +76,22 @@ for x_idx, col_cells in enumerate(ascii_columns):
         streak_svg_elements.append(
             f'  <text x="{x_pos:.1f}" y="{top_offset - 50}" class="rain-streak" '
             f'style="animation-delay: {streak_delay}s">{glyph_stream}</text>'
+        )
+
+    # Continuous faint background Matrix rain (every 2nd column)
+    if x_idx % 2 == 0:
+        stream_len = random.randint(7, 13)
+        bg_glyphs = "".join(
+            f'<tspan x="{x_pos:.1f}" dy="{0 if i == 0 else 11.5}">'
+            f'{random.choice(RAIN_GLYPHS)}</tspan>'
+            for i in range(stream_len)
+        )
+        loop_dur = round(random.uniform(3.2, 6.0), 2)
+        loop_delay = round(random.uniform(1.1, 4.8), 2)
+        bg_rain_elements.append(
+            f'  <text x="{x_pos:.1f}" y="{top_offset - 90}" class="bg-rain" '
+            f'style="animation-duration: {loop_dur}s; animation-delay: {loop_delay}s">'
+            f'{bg_glyphs}</text>'
         )
 
 # Right-side terminal info lines
@@ -114,7 +130,7 @@ for idx, (label, value, l_col, v_col) in enumerate(info_lines):
         f'style="animation-delay: {delay}s">{line_markup}</text>'
     )
 
-drop_distance = int(ascii_height + 60)
+drop_distance = int(ascii_height + 110)
 
 svg_code = f'''<svg xmlns="http://www.w3.org/2000/svg" width="{svg_width}" height="{svg_height}" viewBox="0 0 {svg_width} {svg_height}">
   <defs>
@@ -135,6 +151,15 @@ svg_code = f'''<svg xmlns="http://www.w3.org/2000/svg" width="{svg_width}" heigh
   <style>
     .terminal-bg {{ fill: url(#bgGrad); stroke: url(#borderGlow); stroke-width: 1.5; }}
     .title-text {{ font-family: 'JetBrains Mono', 'Fira Code', monospace; font-size: 12px; fill: #a1a1aa; }}
+    .bg-rain {{
+      font-family: 'JetBrains Mono', 'Fira Code', monospace;
+      font-size: 10px;
+      fill: #22c55e;
+      opacity: 0;
+      animation-name: bgRainLoop;
+      animation-timing-function: linear;
+      animation-iteration-count: infinite;
+    }}
     .ascii-col {{
       font-family: 'JetBrains Mono', 'Fira Code', 'Courier New', monospace;
       font-size: 10px;
@@ -158,6 +183,22 @@ svg_code = f'''<svg xmlns="http://www.w3.org/2000/svg" width="{svg_width}" heigh
     .cursor {{
       fill: #4ade80;
       animation: blink 1s step-end infinite;
+    }}
+    @keyframes bgRainLoop {{
+      0% {{
+        opacity: 0;
+        transform: translateY(0px);
+      }}
+      15% {{
+        opacity: 0.22;
+      }}
+      80% {{
+        opacity: 0.14;
+      }}
+      100% {{
+        opacity: 0;
+        transform: translateY({drop_distance}px);
+      }}
     }}
     @keyframes matrixDrop {{
       0% {{
@@ -209,13 +250,14 @@ svg_code = f'''<svg xmlns="http://www.w3.org/2000/svg" width="{svg_width}" heigh
   <circle cx="24" cy="19" r="5.5" fill="#ef4444" />
   <circle cx="44" cy="19" r="5.5" fill="#eab308" />
   <circle cx="64" cy="19" r="5.5" fill="#22c55e" />
-  <text x="{svg_width // 2}" y="23" text-anchor="middle" class="title-text">mannshah24 — neofetch --matrix-rain --neon</text>
+  <text x="{svg_width // 2}" y="23" text-anchor="middle" class="title-text">mannshah24 — neofetch --matrix-rain --loop</text>
 
   <!-- Vertical Divider -->
   <line x1="378" y1="54" x2="378" y2="{svg_height - 24}" stroke="#27272a" stroke-width="1" stroke-dasharray="4 4" />
 
-  <!-- Clipped Portrait Area (Matrix Rain + Dropping ASCII Columns) -->
+  <!-- Clipped Portrait Area (Continuous Background Rain -> Initial Streaks -> ASCII Portrait) -->
   <g clip-path="url(#portraitClip)" xml:space="preserve">
+{chr(10).join(bg_rain_elements)}
 {chr(10).join(streak_svg_elements)}
 {chr(10).join(col_svg_elements)}
   </g>
@@ -240,4 +282,4 @@ svg_code = f'''<svg xmlns="http://www.w3.org/2000/svg" width="{svg_width}" heigh
 with open(OUTPUT_PATH, "w", encoding="utf-8") as f:
     f.write(svg_code)
 
-print(f"Generated {OUTPUT_PATH} ({COLS}x{row_count} Matrix rain ASCII grid, {svg_width}x{svg_height}px)")
+print(f"Generated {OUTPUT_PATH} ({COLS}x{row_count} ASCII grid with continuous Matrix rain)")
