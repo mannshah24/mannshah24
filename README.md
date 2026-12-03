@@ -53,8 +53,17 @@
 - **Global Hackathon Builder:** Shipped full-stack AI + Web3 prototypes at ETHGlobal New Delhi, ETHOnline, ETHGlobal Mumbai, and Hacker House Goa.
 
 </details>
+<details open>
+<summary><b>⚡ Tech Arsenal</b></summary>
+<br />
 
-<details>
+<div align="center">
+  <img src="./assets/tech-arsenal.svg" alt="Animated Tech Arsenal" width="100%" />
+</div>
+
+</details>
+
+<!-- <details>
 <summary><b>⚡ Tech Arsenal</b></summary>
 <br />
 
@@ -76,7 +85,7 @@
 ![RabbitMQ](https://img.shields.io/badge/RabbitMQ-09090d?style=for-the-badge&logo=rabbitmq&logoColor=f97316)
 ![AWS](https://img.shields.io/badge/AWS-09090d?style=for-the-badge&logo=amazonwebservices&logoColor=facc15)
 
-</details>
+</details> -->
 
 <details>
 <summary><b>🧠 Current Research & Experiments</b></summary>
